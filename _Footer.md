@@ -1,1 +1,1 @@
-Not done yet! If you need aid, please refer to the README file. Note that the interpreter is unfinished and is absolutely littered with bugs and unfinished stuff, so I don't even know why you're using this language, especially in the condition that it's in right now.
+Nothing is done yet! If you need aid, please refer to the README file. Note that the interpreter is unfinished and is absolutely littered with bugs and unfinished stuff, so I don't even know why you're using this language, especially in the condition that it's in right now.
