@@ -1,5 +1,7 @@
 **Operators** are used in many programming languages, including Pupil. They serve many different functions, ranging from arithmetic operations to boolean comparisons.
 
+Note that all operators are calculated left to right in Pupil.
+
 `x + y` - Add\
 `x - y` - Subtract\
 `x * y` - Multiply\
