@@ -2,24 +2,31 @@
 
 Note that all operators are calculated left to right in Pupil.
 
+## List of operators
+### Arithmetic
 `x + y` - Add\
 `x - y` - Subtract\
 `x * y` - Multiply\
 `x / y` - Divide\
 `x ^ y` - Exponentiate
 
+### Bitwise
 `x & y` - Bitwise AND\
 `x | y` - Bitwise OR\
 `x : y` - Bitwise XOR\
 `! x` - Bitwise NOT
 
+### Boolean / Comparison
 `x == y` - Is equal to\
 `x != y` - Is not equal to\
 `x > y` - Is greater than\
 `x < y` - Is less than\
-`x >= y` or `=>` - Is greater than or equal to\
-`x <= y` or `=<` - Is less than or equal to\
+`x >= y` or `x => y` - Is greater than or equal to\
+`x <= y` or `x =< y` - Is less than or equal to\
 `x && y` - Boolean AND\
 `x || y` - Boolean OR\
 `x :: y` - Boolean XOR\
 `!! x` - Boolean NOT
+
+### Misc.
+`x .. y` - String concatenation
