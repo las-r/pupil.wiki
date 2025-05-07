@@ -9,6 +9,7 @@ Note that all operators are calculated left to right in Pupil.
 `x * y` - Multiply\
 `x / y` - Divide\
 `x ^ y` - Exponentiate
+`x % y` - Modulus
 
 ### Bitwise
 `x & y` - Bitwise AND\
