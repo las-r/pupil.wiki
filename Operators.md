@@ -29,5 +29,8 @@ Note that all operators are calculated left to right in Pupil.
 `x :: y` - Boolean XOR\
 `!! x` - Boolean NOT
 
+### Assignment
+`set x A= y` - Set x to x + y (A represents any non-comparison operator)
+
 ### Misc.
 `x .. y` - String concatenation
