@@ -30,7 +30,8 @@ Note that all operators are calculated left to right in Pupil.
 `!! x` - Boolean NOT
 
 ### Assignment
-`set x A= y` - Set x to x + y (A represents any non-comparison operator)
+`set x = y` - Set x to y
+`set x A= y` - Set x to x A y (A represents any non-comparison operator)
 
 ### Misc.
 `x .. y` - String concatenation
