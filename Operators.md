@@ -15,7 +15,6 @@ Note that all operators are calculated left to right in Pupil.
 `x & y` - Bitwise AND\
 `x | y` - Bitwise OR\
 `x : y` - Bitwise XOR\
-`x !` - Bitwise NOT
 
 ### Boolean / Comparison
 `x == y` - Is equal to\
